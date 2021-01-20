@@ -5,15 +5,15 @@ This week was mostly used to finalize our design and build the app.
 I started the week by contextually linking the networkgraph to the "canvas" on the right.
 On monday I linked and reated the layout for the real estate.
 
-**Real estate**
+**Real estate** \
 ![real estate](./img/liveAppRealEstate.png)
 
 On Tuesday I contignued work on the layouts for the people and companies.
 
-**Company**
+**Company** \
 ![company](./img/liveAppCompany.png)
 
-**Person**
+**Person** \
 ![person](./img/liveAppPerson.png)
 
 The rest of the week I used for styling the app and creating as many of the features from the design as possible.
